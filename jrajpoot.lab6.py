@@ -8,7 +8,7 @@ print(names)
 
 print("Enter a number 1, 2, or 3")
 menu = input("1. Add student, 2. Modify student name, 3. Remove student ")
-print(menu)
+#print(menu)
 
 
 if menu == "1":
